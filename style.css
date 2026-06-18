@@ -1,0 +1,249 @@
+.container{
+    display:grid;
+    grid-template-columns: auto;
+}
+.nav{ 
+
+    display:grid;
+    grid-auto-flow: column;
+    gap: 35px;
+    justify-self: center;
+    margin-top: 30px;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 21px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.head h1{
+    font-size: 65px;
+    font-weight: bold;
+}
+.ble{
+    position: absolute;
+    margin-top: 27px;
+    margin-left: 30px;  
+    font-weight: bold;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.buttn{
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 1360px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+    font-size: 18px;
+    padding: 15px 29px;
+}
+ .center {
+    display: grid;
+    /* THIS IS THE MAGIC LINE: It creates 2 equal columns */
+    grid-template-columns: 1fr 1fr; 
+    align-items: center; /* Centers the content vertically */
+    
+    margin: auto;
+    margin-top: 140px; /* Note: I removed the extra semicolon you had here! */
+    width: 1250px;
+    height: 420px;
+    border-radius: 30px;
+    background-color: rgb(248, 248, 240);
+    
+    padding-left: 60px; /* Pushes your text away from the left edge */
+    box-sizing: border-box; /* Prevents the padding from breaking your 1250px width */
+}
+
+img {
+    width: 550px;
+    height: 420px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    justify-self: end;
+    object-fit: cover; /* Highly recommended: prevents your image from stretching out of proportion if the width/height don't perfectly match the original photo */
+}
+
+/* Add this new block to make the button and small text sit side-by-side */
+.head2 {
+    display: grid;
+    grid-template-columns: auto 1fr; /* Button takes what it needs, text takes the rest */
+    align-items: center;
+    gap: 20px; /* Space between button and text */
+    margin-top: 20px;
+}
+h1{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+}
+button{
+    background-color: yellow;
+    color:  black;
+    font-weight: bold;
+    border-radius: 12px;
+    padding: 10px 30px;
+    box-shadow: rgb(11, 5, 5);
+    border: white;
+}
+h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.center2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    margin: 50px auto;
+    
+    padding: 60px;
+    border-radius: 20px;
+
+}
+.dot{
+    width: 18px;
+    height: 18px;
+    background-color: yellow;
+    border-radius: 50%;
+    flex-shrink: 0;
+
+}
+.heading{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.heading h3{
+    margin: 0;
+    font-size: 26px;
+    font-weight: 500;
+}
+.card p{
+    margin: 0;
+    line-height: 1.7;
+    font-size: 20px;
+    color: rgb(59, 59, 60);
+}
+.center3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+
+    margin: 0 auto;
+    padding: 100px;
+    width: 100%;
+    max-width: 1100%;
+    box-sizing: border-box;
+
+   background-color: BLACK;
+    height: 600px;
+
+}
+.text-content2{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+.text-content2 h1{
+    text-size: 24px;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+body{
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.imagebox{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+
+}
+.text-content2 p,.text-content2 ul{
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+.center4{
+    display: grid;
+    grid-template-columns: repeat(3, 320px);
+    gap: 190px;
+
+    padding: 100px;
+}
+ .para{
+    background: #eae0e0;
+    padding: 25px;
+    border-radius: 10px;
+    width: 320px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+}
+.para p{
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+.para img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.para h3{
+    margin: 15px 0 0 0;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: left;
+
+}
+.center5{
+    width: 100%;
+    margin-top: 30px;
+}
+.center5 img{
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+}
+.center6{
+    display: flex;
+     justify-content: center;   
+     flex-wrap: wrap;
+    gap: 50px;
+    padding: 80px 40px;
+    color: white;
+    width: 100%;
+     background-color: rgb(10, 10, 10);
+     box-sizing: border-box;
+}
+.center6 div{
+    display: flex;
+    flex-direction: column;
+}
+.center6 h3{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 500;
+} 
+.mail button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+}
+
+/* Targets only the small paragraph right under the subscribe box */
+.center6 .mail + p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #a4a9b6;
+    max-width: 220px; /* Forces the text to wrap exactly like the picture */
+}
